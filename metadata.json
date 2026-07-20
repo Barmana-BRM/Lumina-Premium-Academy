@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Premium Academy",
+  "description": "A premium, world-class EdTech platform featuring courses, gamified learning paths, quizzes, AI assistance, and beautiful analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
